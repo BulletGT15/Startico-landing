@@ -1,0 +1,64 @@
+main{
+    width: 100%;
+    height: 84.5vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #162E3C;
+    background-image: url(src/Main/components/MainScreen/images/bg1.svg), url(src/Main/components/MainScreen/images/bg2.svg), url(src/Main/components/MainScreen/images/bg3.svg);
+    background-repeat: no-repeat, no-repeat, no-repeat;
+    background-size: 12.5%, 11.5%, 18%;
+    background-position: 0 6rem, 100% 16rem, 0 150%;
+    .main-container{
+        width: 48%;
+        height: 80%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-wrap: wrap;
+        h1{
+            width: 100%;
+            text-align: center;
+            font-family: "Fraunces Regular";
+            color: white;
+            font-size: 3.5rem;
+            line-height: 4.3rem;
+        }
+        p{
+            width: 100%;
+            text-align: center;
+            font-family: "Space Grotesk", sans-serif;
+            color: white;
+            font-size: 1.25rem;
+        }
+        button{
+            width: 19%;
+            height: 3.5rem;
+            margin: 0.3rem;
+            border-radius: 2rem;
+            border: 0;
+            color: white;
+            background-color: #00000000;
+            font-family: "Space Grotesk", sans-serif;
+            font-weight: 500;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: 0.2s;
+            &:hover{
+                color: black;
+                background-color: #DDF0A7;
+                transition: 0.2s;
+            }
+        }
+        div{
+            width: 85%;
+            height: 3rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            img{
+                width: 21%;
+            }
+        }
+    }
+}

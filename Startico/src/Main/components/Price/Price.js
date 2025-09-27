@@ -1,0 +1,32 @@
+export const PriceCard = [
+    {
+        id: 1,
+        plan: "Basic",
+        priceMo: "$19",
+        priceYe: "$199",
+        include1: "Vestibulum posuere odio",
+        include2: "Id purus maximus condimentum",
+        include3: "Vel convallis nibh duis",
+    },
+    {
+        id: 2,
+        plan: "Business",
+        priceMo: "$29",
+        priceYe: "$299",
+        include1: "Maximus condimentum turpis",
+        include2: "Nullam faucibus dictum accumsan",
+        include3: "Vivamus ante dolor",
+        include4: "Purus in convallis pharetra",
+    },
+    {
+        id: 3,
+        plan: "Enterprise",
+        priceMo: "$49",
+        priceYe: "$499",
+        include1: "Phasellus finibus lectus",
+        include2: "At blandit mollis maecenas",
+        include3: "Nec ultrices lectus eune",
+        include4: "Mattis facilisis lacus aliquet",
+        include5: "Am condimentum cursus",
+    },
+]

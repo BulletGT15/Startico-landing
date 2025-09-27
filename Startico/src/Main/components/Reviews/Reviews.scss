@@ -1,0 +1,79 @@
+.Reviews{
+    width: 100%;
+    height: 120vh;
+    display: flex;
+    flex-wrap: wrap;
+    align-content: space-evenly;
+    justify-content: center;
+    background-color: #162E3C;
+    background-image: url(src/Main/components/Reviews/images/bg1.svg), url(src/Main/components/Reviews/images/bg2.svg);
+    background-repeat: no-repeat;
+    background-size: 18%, 10%;
+    background-position: top 0% right 0%, bottom 10% left 0%;
+    p{
+        width: 100%;
+        text-align: center;
+        color: white;
+        &:first-of-type{
+            font-size: 2.8rem;
+            font-family: "Fraunces Regular";
+        }
+        &:last-of-type{
+            font-size: 1.05rem;
+            font-family: "Space Grotesk", sans-serif;
+        }
+    }
+    .Reviews-container{
+        width: 88vw;
+        height: 90vh;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-content: space-between;
+        .Reviews-container-inside{
+            width: 45%;
+            height: 22vh;
+            padding: 1.5rem 2.2rem;
+            display: flex;
+            flex-wrap: wrap;
+            align-content: space-between;
+            justify-content: start;
+            background-color: white;
+            border-radius: 2rem;
+            img{
+                width: 4.4%;
+                height: 13%;
+            }
+            p{
+                width: 100%;
+                text-align: left;
+                font-size: 1rem;
+                font-family: "Space Grotesk", sans-serif;
+                color: #49616E;
+            }
+            .Reviews-container-inside-author{
+                width: 50%;
+                height: 30%;
+                display: flex;
+                align-items: center;
+                padding: 0;
+                img{
+                    width: 17%;
+                    height: 100%;
+                    font-size: 1rem;
+                }
+                p{
+                    width: 60%;
+                    font-size: 0.9rem;
+                    line-height: 1.3rem;
+                    padding: 0rem 1rem;
+                    color: #162E3C;
+                    font-family: "Space Grotesk", sans-serif;
+                    span:last-of-type{
+                        color: #49616E;
+                    }
+                }
+            }
+        }
+    }
+}

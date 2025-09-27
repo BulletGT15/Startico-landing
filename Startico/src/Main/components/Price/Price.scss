@@ -1,0 +1,158 @@
+.Price{
+    width: 100%;
+    height: 120vh;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    align-content: center;
+    justify-content: center;
+    p{
+        text-align: center;
+        &:first-of-type{
+            padding: 0.5rem 1rem;
+            font-family: "Space Grotesk", sans-serif;
+            background-color: #DDF0A7;
+            border-radius: 2rem;
+            font-size: 1rem;
+            color: #162E3C;
+        }
+        &:nth-of-type(2){
+            width: 100%;
+            font-family: "Fraunces Regular";
+            font-size: 2.8rem;
+            color: #162E3C;
+        }
+        &:last-of-type{
+            width: 100%;
+            font-family: "Space Grotesk", sans-serif;
+            color: #49616E;
+        }
+    }
+    .Price-container{
+        width: 85%;
+        height: 65%;
+        display: flex;
+        align-items: end;
+        justify-content: space-between;
+        margin-top: 5vh;
+        .Price-container-inside{
+            width: 23%;
+            height: 75%;
+            padding: 3.2rem 2.5rem;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: end;
+            align-content: space-between;
+            border-radius: 3rem;
+            background-color: #162E3C;
+            background-image: url(src/Main/components/Price/images/Credit-card-light.svg);
+            background-repeat: no-repeat;
+            background-position: 50% 4%;
+            transition: 0.2s;
+            &:first-of-type{
+                p{
+                    &:nth-of-type(8), &:last-of-type{
+                        div{
+                            width: 0;
+                            height: 0;
+                        }
+                    }
+                }
+            }
+            &:nth-of-type(2){
+                p{
+                    &:last-of-type{
+                        div{
+                            width: 0;
+                            height: 0;
+                        }
+                    }
+                }
+            }
+            p{
+                width: 100%;
+                display: flex;
+                text-align: left;
+                color: white;
+                &:first-of-type{
+                    margin-top: 4vh;
+                    font-size: 1.5rem;
+                    background-color: #00000000;
+                    font-family: "Fraunces Regular";
+                }
+                &:nth-of-type(2){
+                    font-size: 3rem;
+                    font-family: "Fraunces Regular";
+                }
+                &:nth-of-type(3){
+                    font-size: 1rem;
+                    font-family: "Space Grotesk", sans-serif;
+                }
+                &:nth-of-type(4){
+                    font-size: 1rem;
+                    font-family: "Space Grotesk", sans-serif;
+                }
+                &:nth-of-type(5){
+                    font-size: 1rem;
+                    font-family: "Space Grotesk", sans-serif;
+                }
+                &:nth-of-type(6){
+                    font-size: 1rem;
+                    font-family: "Space Grotesk", sans-serif;
+                }
+                &:nth-of-type(7){
+                    font-size: 1rem;
+                    font-family: "Space Grotesk", sans-serif;
+                }
+                &:nth-of-type(8){
+                    font-size: 1rem;
+                    font-family: "Space Grotesk", sans-serif;
+                }
+                &:last-of-type{
+                    font-size: 1rem;
+                    font-family: "Space Grotesk", sans-serif;
+                }
+            }
+            .Price-card-line{
+                width: 100%;
+                border-bottom: 0.1rem solid #223E4E;
+            }
+            .Price-card-circle{
+                width: 2rem;
+                height: 2rem;
+                border-radius: 1rem;
+                margin-right: 1rem;
+                background-color: #DDF0A7;
+            }
+            button{
+                width: 100%;
+                height: 3.5rem;
+                border: 0;
+                border-radius: 2rem;
+                cursor: pointer;
+                font-family: "Space Grotesk", sans-serif;
+                font-size: 1.2rem;
+                font-weight: 600;
+                background-color: #DDF0A7;
+                color: #162E3C;
+            }
+            &:hover{
+                width: 25%;
+                height: 86.5%;
+                background-color: #DDF0A7;
+                background-image: url(src/Main/components/Price/images/Credit-card-dark.svg);
+                transition: 0.2s;
+                p{
+                    color: #162E3C;
+                }
+                .Price-card-circle{
+                    background-color: #162E3C;
+                }
+                button{
+                    background-color: #162E3C;
+                    color: white;
+                }
+            }
+        }
+    }
+}
